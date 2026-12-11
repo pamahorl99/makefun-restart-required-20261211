@@ -9,8 +9,9 @@ import os
 LINE = (
     "Restart required to install updates. Honestly, we waited until you "
     "had 47 tabs open, an unsaved document, and a call in 2 minutes. "
-    "The update moves one icon 3 pixels. [Restart now] [In 4 min]"
+    "The update moves one icon 3 pixels. [Restart now] [Snooze 4 min]"
 )
+assert 1 <= len(LINE) <= 199 and "\n" not in LINE
 
 
 def main() -> None:
